@@ -1,0 +1,164 @@
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 24px;
+}
+
+.layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.main {
+  flex: 2;
+}
+
+.sidebar {
+  flex: 1;
+}
+
+.videoBox {
+  background: linear-gradient(135deg, #4a6fdb, #2f5fdb);
+  border-radius: 16px;
+  padding: 60px 30px;
+  text-align: center;
+  color: var(--color-white);
+  margin-bottom: 20px;
+}
+
+.playButton {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.25);
+  border: none;
+  color: var(--color-white);
+  font-size: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.videoText h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.videoText p {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.stepsList {
+  background-color: var(--color-white);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  padding: 10px 20px;
+}
+
+.stepItem {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.stepItem:last-child {
+  border-bottom: none;
+}
+
+.stepNumber {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stepTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 4px;
+}
+
+.stepDescription {
+  font-size: 13px;
+  color: var(--color-text-gray);
+  line-height: 1.5;
+}
+
+.sidebarHeading {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.recommendedCard {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  background-color: var(--color-white);
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.recommendedCard img {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.recommendedTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.recommendedMeta {
+  font-size: 11px;
+  color: var(--color-text-gray);
+}
+
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 17px;
+  }
+
+  .videoBox {
+    padding: 40px 20px;
+  }
+
+  .videoText h3 {
+    font-size: 15px;
+  }
+}

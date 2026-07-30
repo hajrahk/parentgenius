@@ -1,0 +1,68 @@
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 16px;
+}
+
+.box {
+  background-color: var(--color-white);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.boxTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 12px;
+}
+
+.ageGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.age, .ageActive {
+  padding: 8px;
+  font-size: 11px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background-color: var(--color-white);
+  cursor: pointer;
+  color: var(--color-text-dark);
+}
+
+.ageActive {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-color: var(--color-primary);
+}
+
+.topicRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--color-text-gray);
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  .ageGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

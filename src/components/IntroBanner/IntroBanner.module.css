@@ -1,0 +1,30 @@
+.introBanner {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px 20px 60px;
+}
+.heading {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.highlight {
+  color: var(--color-accent-green);
+}
+
+.text {
+  font-size: 15px;
+  color: var(--color-text-gray);
+  line-height: 1.6;
+}
+@media (max-width: 480px) {
+  .heading {
+    font-size: 22px;
+  }
+
+  .text {
+    font-size: 14px;
+  }
+}

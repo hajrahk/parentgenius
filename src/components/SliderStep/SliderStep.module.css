@@ -1,0 +1,87 @@
+.question {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 24px;
+}
+
+.sliderBlock {
+  margin-bottom: 30px;
+}
+
+.childLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-gray);
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.numberRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.number {
+  font-size: 15px;
+  color: var(--color-text-gray);
+}
+
+.activeNumber {
+  background-color: var(--color-accent-green);
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: 20px;
+  padding: 10px 16px;
+  border-radius: 12px;
+}
+
+.slider {
+  width: 100%;
+  accent-color: var(--color-accent-green);
+}
+
+.buttonRow {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.nextBtn {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  padding: 14px 40px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.backBtn {
+  background-color: transparent;
+  border: 1px solid var(--color-text-gray);
+  color: var(--color-text-dark);
+  padding: 14px 30px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+@media (max-width: 480px) {
+  .question {
+    font-size: 16px;
+  }
+
+  .buttonRow {
+    flex-direction: column;
+  }
+
+  .nextBtn, .backBtn {
+    width: 100%;
+  }
+}

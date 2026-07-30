@@ -1,0 +1,90 @@
+.card {
+  background-color: var(--color-white);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  position: relative;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  border: 2px solid transparent;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(47, 95, 219, 0.15);
+  border-color: var(--color-primary);
+}
+
+.highlighted {
+  border: 2px solid var(--color-primary);
+  box-shadow: 0 20px 40px rgba(47, 95, 219, 0.15);
+}
+
+.badge {
+  position: absolute;
+  top: -14px;
+  right: 24px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin-bottom: 24px;
+}
+
+.period {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-gray);
+}
+
+.features {
+  margin-bottom: 30px;
+}
+
+.features li {
+  font-size: 14px;
+  color: var(--color-text-gray);
+  margin-bottom: 12px;
+}
+
+.button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid var(--color-primary);
+  background-color: transparent;
+  color: var(--color-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.button:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.highlighted .button {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+}
+
+.highlighted .button:hover {
+  background-color: var(--color-primary-dark);
+}

@@ -1,0 +1,43 @@
+.switcher {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 30px 20px;
+}
+
+.tab, .activeTab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 24px;
+  border: 1px solid #e5e7eb;
+  background-color: var(--color-white);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.activeTab {
+  background-color: var(--color-accent-green);
+  color: var(--color-white);
+  border-color: var(--color-accent-green);
+}
+
+.icon {
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  .switcher {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .tab, .activeTab {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}

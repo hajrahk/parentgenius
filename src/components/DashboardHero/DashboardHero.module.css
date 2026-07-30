@@ -1,0 +1,75 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  background: linear-gradient(135deg, rgba(74, 111, 219, 0.9), rgba(47, 95, 219, 0.95));
+  padding: 50px 40px;
+  border-radius: 0 0 40px 40px;
+}
+
+.left {
+  flex: 1;
+  color: var(--color-white);
+}
+
+.heading {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  max-width: 400px;
+}
+
+.searchBox {
+  display: flex;
+  background-color: var(--color-white);
+  border-radius: 30px;
+  padding: 6px;
+  max-width: 450px;
+}
+
+.searchBox input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+
+.searchBox button {
+  background-color: var(--color-accent-green);
+  color: var(--color-white);
+  border: none;
+  padding: 10px 24px;
+  border-radius: 24px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.right {
+  flex: 0 0 380px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .heading {
+    max-width: 100%;
+    font-size: 22px;
+  }
+
+  .searchBox {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .right {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 400px;
+  }
+}

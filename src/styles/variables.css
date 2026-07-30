@@ -1,0 +1,10 @@
+:root {
+  --color-primary: #2f5fdb;
+  --color-primary-dark: #1e3fa0;
+  --color-accent-green: #4caf50;
+  --color-text-dark: #1a1a2e;
+  --color-text-gray: #6b7280;
+  --color-bg-light: #f5f7ff;
+  --color-white: #ffffff;
+  --font-main: 'Poppins', sans-serif;
+}
