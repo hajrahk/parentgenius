@@ -12,7 +12,7 @@ import Modal from '../../components/Modal/Modal';
 const TOTAL_STEPS = 10;
 
 function OnboardingFlow() {
-  const [currentStep, setCurrentStep] = useState(10);
+  const [currentStep, setCurrentStep] = useState(1);
   const [answers, setAnswers] = useState({});
   const [activeModal, setActiveModal] = useState(null); // null, 'notifications', 'rating'
   const navigate = useNavigate();
