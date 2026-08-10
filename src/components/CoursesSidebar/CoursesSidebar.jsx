@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import styles from './CoursesSidebar.module.css';
 
 const childAges = ['Newborn (0-3mo)', 'Infant (3-11mo)', 'Toddler (1-3 yrs)', 'Child (4-12yrs)', 'Teen (13+)'];
@@ -11,11 +11,14 @@ const topics = [
 ];
 
 function CoursesSidebar({ selectedAge, setSelectedAge, selectedTopics, setSelectedTopics }) {
+  const navigate = useNavigate();
+
   const toggleTopic = (topic) => {
     if (selectedTopics.includes(topic)) {
       setSelectedTopics(selectedTopics.filter((t) => t !== topic));
     } else {
       setSelectedTopics([...selectedTopics, topic]);
+      navigate(`/topic-results?topic=${encodeURIComponent(topic)}`);
     }
   };
 

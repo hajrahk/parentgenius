@@ -129,7 +129,78 @@
     margin-top: 12px;
   }
 }
+.profileWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-bg-light);
+  padding: 6px 12px 6px 6px;
+  border-radius: 24px;
+}
 
+.profileAvatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.profileName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-dark);
+}
+
+.logoutBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--color-text-gray);
+}
+.profileWrapper {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdownArrow {
+  font-size: 12px;
+  color: var(--color-text-gray);
+  margin-left: 4px;
+}
+
+.profileDropdown {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background-color: var(--color-white);
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  padding: 8px;
+  min-width: 120px;
+  z-index: 50;
+}
+
+.profileDropdown button {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: var(--color-text-dark);
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.profileDropdown button:hover {
+  background-color: var(--color-bg-light);
+}
 @media (max-width: 480px) {
   .navbar {
     padding: 10px 16px;

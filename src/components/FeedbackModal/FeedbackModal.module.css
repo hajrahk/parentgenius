@@ -1,0 +1,136 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modal {
+  background-color: var(--color-white);
+  border-radius: 16px;
+  overflow: hidden;
+  width: 380px;
+  max-width: 100%;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px;
+  font-weight: 700;
+}
+
+.body {
+  padding: 30px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.helpedOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.option {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.selected {
+  background-color: var(--color-accent-green);
+  border-color: var(--color-accent-green);
+  color: var(--color-white);
+  font-weight: 600;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--color-text-gray);
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.feedbackLabel {
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 22px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 70px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 13px;
+  resize: none;
+  outline: none;
+  margin-bottom: 6px;
+}
+
+.charCount {
+  font-size: 11px;
+  color: var(--color-text-gray);
+  text-align: right;
+  margin-bottom: 16px;
+}
+
+.submitBtn {
+  width: 100%;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  padding: 14px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media (max-width: 420px) {
+  .modal {
+    width: 100%;
+  }
+
+  .body {
+    padding: 24px 20px;
+  }
+}

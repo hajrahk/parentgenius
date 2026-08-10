@@ -1,0 +1,143 @@
+.hero {
+  background: linear-gradient(135deg, rgba(74, 111, 219, 0.9), rgba(47, 95, 219, 0.95));
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--color-white);
+}
+
+.dayLabel {
+  font-size: 13px;
+  opacity: 0.85;
+  font-style: italic;
+  margin-bottom: 6px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.tipCard {
+  background-color: var(--color-accent-green);
+  border-radius: 16px;
+  padding: 20px;
+  max-width: 550px;
+  margin: 0 auto;
+  display: flex;
+  gap: 14px;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.tipIcon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.wrapper {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.whyBox {
+  background-color: #eaf7ea;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.whyBox h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #2e8b3d;
+  margin-bottom: 14px;
+}
+
+.whyBox p {
+  font-size: 13px;
+  color: var(--color-text-gray);
+  line-height: 1.7;
+}
+
+.strategyBox, .journalBox {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  background-color: var(--color-white);
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.strategyBox {
+  background-color: #eef2ff;
+}
+
+.strategyIcon, .journalIcon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.strategyBox h4, .journalBox h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+}
+
+.strategyBox p {
+  font-size: 13px;
+  color: var(--color-text-gray);
+}
+
+.journalContent {
+  flex: 1;
+}
+
+.journalContent h4 {
+  color: var(--color-text-dark);
+}
+
+.journalContent textarea {
+  width: 100%;
+  min-height: 60px;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  color: var(--color-text-gray);
+  resize: none;
+  font-family: inherit;
+}
+
+.completeWrapper {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.completeBtn {
+  background-color: var(--color-accent-green);
+  color: var(--color-white);
+  border: none;
+  padding: 14px 50px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 19px;
+  }
+
+  .strategyBox, .journalBox {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+}
